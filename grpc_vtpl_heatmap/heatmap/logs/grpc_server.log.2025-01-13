@@ -1,0 +1,3 @@
+2025-01-13 11:47:34,211 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-01-13 11:47:34,428 - grpc_ips - INFO - Successfully connected to MongoDB!
+2025-01-13 11:47:51,297 - grpc_ips - INFO - Server is shutting down...

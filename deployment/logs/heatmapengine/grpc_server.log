@@ -1,0 +1,135 @@
+2025-04-17 12:50:57,454 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:50:57,454 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:50:57,454 - grpc_ips - INFO - Connecting in replica mode.
+2025-04-17 12:50:57,454 - grpc_ips - INFO - Replica Set Mongo is in use
+2025-04-17 12:51:02,464 - grpc_ips - ERROR - Failed to connect to MongoDB: No replica set members found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800abd957b2c1b842998eac, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('172.232.102.124', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.232.96.122', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.235.17.254', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:51:06,286 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:51:06,286 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:51:06,286 - grpc_ips - INFO - Connecting in replica mode.
+2025-04-17 12:51:06,286 - grpc_ips - INFO - Replica Set Mongo is in use
+2025-04-17 12:51:11,297 - grpc_ips - ERROR - Failed to connect to MongoDB: No replica set members found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800abe2dd30a24d7ae7d0fc, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('172.232.102.124', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.232.96.122', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.235.17.254', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:51:15,140 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:51:15,140 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:51:15,140 - grpc_ips - INFO - Connecting in replica mode.
+2025-04-17 12:51:15,140 - grpc_ips - INFO - Replica Set Mongo is in use
+2025-04-17 12:51:20,149 - grpc_ips - ERROR - Failed to connect to MongoDB: No replica set members found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800abeba6f34be970295482, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('172.232.102.124', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.232.96.122', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.235.17.254', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:51:24,191 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:51:24,191 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:51:24,191 - grpc_ips - INFO - Connecting in replica mode.
+2025-04-17 12:51:24,191 - grpc_ips - INFO - Replica Set Mongo is in use
+2025-04-17 12:51:29,200 - grpc_ips - ERROR - Failed to connect to MongoDB: No replica set members found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800abf4041d9e887c0e0e17, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('172.232.102.124', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.232.96.122', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.235.17.254', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:51:33,698 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:51:33,699 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:51:33,699 - grpc_ips - INFO - Connecting in replica mode.
+2025-04-17 12:51:33,699 - grpc_ips - INFO - Replica Set Mongo is in use
+2025-04-17 12:51:38,707 - grpc_ips - ERROR - Failed to connect to MongoDB: No replica set members found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800abfd5d72511ba773f25b, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('172.232.102.124', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.232.96.122', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.235.17.254', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:51:43,996 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:51:43,996 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:51:43,996 - grpc_ips - INFO - Connecting in replica mode.
+2025-04-17 12:51:43,996 - grpc_ips - INFO - Replica Set Mongo is in use
+2025-04-17 12:51:49,004 - grpc_ips - ERROR - Failed to connect to MongoDB: No replica set members found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800ac078e0f2a6ad722a877, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('172.232.102.124', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.232.96.122', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.235.17.254', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:51:55,919 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:51:55,919 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:51:55,919 - grpc_ips - INFO - Connecting in replica mode.
+2025-04-17 12:51:55,919 - grpc_ips - INFO - Replica Set Mongo is in use
+2025-04-17 12:52:00,928 - grpc_ips - ERROR - Failed to connect to MongoDB: No replica set members found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800ac13ad59226730358d5f, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('172.232.102.124', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.232.96.122', 27017) server_type: Unknown, rtt: None>, <ServerDescription ('172.235.17.254', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:55:32,609 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:55:32,609 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:55:32,609 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 12:55:32,609 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 12:55:37,617 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800acecb0fa676048c2d58b, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:55:40,324 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:55:40,325 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:55:40,325 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 12:55:40,325 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 12:55:45,332 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800acf4ad8bfe558fe551fc, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:55:47,905 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:55:47,905 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:55:47,905 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 12:55:47,905 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 12:55:52,913 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800acfbd7e57171823501b1, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:55:55,633 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:55:55,633 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:55:55,633 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 12:55:55,633 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 12:56:00,640 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800ad03e90be37addd02514, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:56:03,111 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:56:03,111 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:56:03,111 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 12:56:03,111 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 12:56:08,118 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800ad0b688b36455f898ce7, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:56:11,874 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:56:11,874 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:56:11,874 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 12:56:11,874 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 12:56:16,881 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800ad13cad667be063f74b1, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:56:21,782 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:56:21,782 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:56:21,782 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 12:56:21,783 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 12:56:26,788 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800ad1dcbc8cff7c5df6c0d, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:56:34,793 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:56:34,793 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:56:34,793 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 12:56:34,793 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 12:56:39,799 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800ad2ae746b4b9a9a5da0b, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 12:56:54,230 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 12:56:54,231 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 12:56:54,231 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 12:56:54,231 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 12:56:59,238 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800ad3ebc1ce10ae9a158a6, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 13:09:40,454 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 13:09:40,455 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 13:09:40,455 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 13:09:40,455 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 13:09:45,462 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800b03c639e31cc4593338a, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 13:09:47,774 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 13:09:47,774 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 13:09:47,774 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 13:09:47,774 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 13:09:52,781 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800b04354d08e3e68249632, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 13:09:55,401 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 13:09:55,401 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 13:09:55,401 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 13:09:55,401 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 13:10:00,408 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800b04b0a0da1577941a322, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 13:10:02,965 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 13:10:02,965 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 13:10:02,965 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 13:10:02,965 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 13:10:07,973 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800b05276528de968cd6c26, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 13:10:10,923 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 13:10:10,923 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 13:10:10,923 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 13:10:10,923 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 13:10:15,930 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800b05a8ed0bc7ad30bd485, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 13:10:19,820 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 13:10:19,820 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 13:10:19,820 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 13:10:19,820 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 13:10:24,827 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800b06343fc47f0456dd901, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 13:10:30,221 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 13:10:30,221 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 13:10:30,221 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 13:10:30,221 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 13:10:35,228 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800b06e3bf147edd535555d, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 13:10:43,785 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 13:10:43,785 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 13:10:43,785 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 13:10:43,785 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 13:10:48,791 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800b07bd9c2e8aaad798444, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 13:11:03,825 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 13:11:03,825 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 13:11:03,825 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 13:11:03,825 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 13:11:08,832 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800b08f7b927cb80b2fdf24, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 13:11:36,712 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 13:11:36,712 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 13:11:36,712 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 13:11:36,712 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 13:11:41,719 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800b0b03128e2efd7140378, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>
+2025-04-17 13:12:35,372 - grpc_ips - INFO - Config file not found, using environment variables
+2025-04-17 13:12:35,372 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-04-17 13:12:35,372 - grpc_ips - INFO - Connecting in single mode.
+2025-04-17 13:12:35,372 - grpc_ips - INFO - Single Mongo is in use
+2025-04-17 13:12:40,379 - grpc_ips - ERROR - Failed to connect to MongoDB: No servers found yet, Timeout: 5.0s, Topology Description: <TopologyDescription id: 6800b0eba6ae75d4ff09935c, topology_type: Unknown, servers: [<ServerDescription ('172.16.1.237', 27017) server_type: Unknown, rtt: None>]>

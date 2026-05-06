@@ -1,0 +1,33 @@
+services:
+  heatmapengine:
+    build:
+      context: ./docker-build
+      dockerfile: Dockerfile
+    restart: always
+    volumes:
+      - ./logs/heatmapengine:/root/workfiles/heatmap/logs
+      - /etc/timezone:/etc/timezone:ro
+      - /etc/localtime:/etc/localtime:ro
+    environment:
+      - REPLICA_SET_OR_SINGLE_HOSTS=172.16.1.237
+      - REPLICA_SET_NAME=VSaaS-QA-rs0
+      - PORT=27017
+      - USERNAME=root
+      - PASSWORD=root@central1234
+      - AUTH_SOURCE=admin
+      - AUTH_MECHANISM=SCRAM-SHA-256
+      - DB_NAME=v1
+      - WRITE_CONCERN=majority
+      - READ_PREFERENCE=secondaryPreferred
+      - TIMEOUT=5000
+      - IS_IMAGE_MATRIX_REQUIRED=false
+      - IS_IMAGE_BYTES_REQUIRED=true
+      - MONGO_MODE=single
+      - SERVER_PORT=2533
+    ports:
+      - "2533:2533"
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10k"
+        max-file: "2"

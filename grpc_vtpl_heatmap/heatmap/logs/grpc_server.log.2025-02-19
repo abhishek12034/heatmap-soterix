@@ -1,0 +1,37 @@
+2025-02-19 14:26:45,562 - grpc_ips - INFO - Server is shutting down...
+2025-02-19 14:26:47,022 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-02-19 14:26:47,022 - grpc_ips - INFO - Connecting in replica mode.
+2025-02-19 14:26:47,022 - grpc_ips - INFO - Replica Set Mongo is in use
+2025-02-19 14:26:47,248 - grpc_ips - INFO - Successfully connected to MongoDB!
+2025-02-19 14:26:54,940 - grpc_ips - INFO - Processing getHeatMapData request.
+2025-02-19 14:26:54,941 - grpc_ips - INFO - Zone Points  [[0, 0], [0, 1920], [1080, 1920], [1080, 0]]
+2025-02-19 14:26:54,941 - grpc_ips - INFO - Constructed MongoDB query: {'metaAttributeEvent.channelId': 2, 'metaAttributeEvent.objectType': 1, 'eventDetails.startTimeStamp': {'$gte': 1739445715687}, 'eventDetails.endTimeStamp': {'$lte': 1739532115687}}
+2025-02-19 14:26:54,941 - grpc_ips - INFO - Constructed MongoDB query: {'metaAttributeEvent.channelId': 2, 'metaAttributeEvent.objectType': 1, 'eventDetails.startTimeStamp': {'$gte': 1739445715687}, 'eventDetails.endTimeStamp': {'$lte': 1739532115687}}
+2025-02-19 14:26:55,092 - grpc_ips - INFO - Found 0 matching documents.
+2025-02-19 14:26:55,092 - grpc_ips - INFO - All Track Ids: [] and Length is 0
+2025-02-19 14:26:55,092 - grpc_ips - INFO - Target Type 1
+2025-02-19 14:26:55,092 - grpc_ips - INFO - in_id_list: []
+2025-02-19 14:26:55,092 - grpc_ips - INFO - vn_mongo_client: MongoClient(host=['172.235.27.234:27017', '172.232.108.26:27017', '172.232.108.135:27017'], document_class=dict, tz_aware=False, connect=True, authsource='admin', authmechanism='SCRAM-SHA-256', replicaset='rsQA', w='majority', readpreference='secondaryPreferred', serverselectiontimeoutms=5000)
+2025-02-19 14:26:55,092 - grpc_ips - INFO - in_target_type: 1
+2025-02-19 14:26:55,092 - grpc_ips - INFO - ms_to_seperate_obj: 300000
+2025-02-19 14:26:55,093 - grpc_ips - INFO - in_timeStamp_min: 1739445715687
+2025-02-19 14:26:55,093 - grpc_ips - INFO - in_timeStamp_max: 1739532115687
+2025-02-19 14:26:55,093 - grpc_ips - INFO - in_siteId: 1
+2025-02-19 14:26:55,093 - grpc_ips - INFO - in_channelId: 2
+2025-02-19 14:26:55,093 - grpc_ips - INFO - in_ms_th_dwell_time: 2000
+2025-02-19 14:26:55,093 - grpc_ips - INFO - in_polygon_rc_pt_list: [[0, 0], [0, 1920], [1080, 1920], [1080, 0]]
+2025-02-19 14:26:55,093 - grpc_ips - INFO - poly_ref_ht: 1080
+2025-02-19 14:26:55,093 - grpc_ips - INFO - poly_ref_wd: 1920
+2025-02-19 14:26:55,093 - grpc_ips - INFO - im_ref_ht: 1080
+2025-02-19 14:26:55,093 - grpc_ips - INFO - im_ref_wd: 1920
+2025-02-19 14:26:55,093 - grpc_ips - INFO - in_data_test_flag: False
+2025-02-19 14:26:55,093 - grpc_ips - INFO - color_scheme_available_flag: True
+2025-02-19 14:26:55,093 - grpc_ips - INFO - color_scheme: 2
+2025-02-19 14:26:55,093 - grpc_ips - INFO - color_hex: #FF0000
+2025-02-19 14:26:55,093 - grpc_ips - INFO - thickness_cntrl: 0.5
+2025-02-19 14:26:55,093 - grpc_ips - INFO - jpg_alpha_img_path: 
+2025-02-19 14:26:55,093 - grpc_ips - INFO - jpg_heatmap_img_path: 
+2025-02-19 14:26:55,094 - grpc_ips - INFO - in_print_flag: False
+2025-02-19 14:26:55,256 - grpc_ips - INFO - Image processing completed successfully
+2025-02-19 14:26:55,256 - grpc_ips - INFO - Response constructed successfully.
+2025-02-19 14:29:58,459 - grpc_ips - INFO - Server is shutting down...

@@ -1,0 +1,13 @@
+2025-03-07 19:02:47,137 - grpc_ips - INFO - Config file not found, using environment variables
+2025-03-07 19:02:55,729 - grpc_ips - INFO - Server is shutting down...
+2025-03-07 19:02:56,796 - grpc_ips - INFO - Config file not found, using environment variables
+2025-03-07 19:02:56,796 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-03-07 19:02:56,796 - grpc_ips - INFO - Connecting in single mode.
+2025-03-07 19:02:56,796 - grpc_ips - INFO - Single Mongo is in use
+2025-03-07 19:02:57,816 - grpc_ips - INFO - Successfully connected to MongoDB!
+2025-03-07 19:09:11,118 - grpc_ips - INFO - Server is shutting down...
+2025-03-07 19:16:21,610 - grpc_ips - INFO - Config file not found, using environment variables
+2025-03-07 19:16:21,610 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-03-07 19:16:21,610 - grpc_ips - INFO - Connecting in single mode.
+2025-03-07 19:16:21,610 - grpc_ips - INFO - Single Mongo is in use
+2025-03-07 19:16:22,324 - grpc_ips - INFO - Successfully connected to MongoDB!

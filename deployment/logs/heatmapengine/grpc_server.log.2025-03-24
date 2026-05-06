@@ -1,0 +1,5 @@
+2025-03-24 12:51:23,821 - grpc_ips - INFO - Config file not found, using environment variables
+2025-03-24 12:51:23,841 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-03-24 12:51:23,845 - grpc_ips - INFO - Connecting in replica mode.
+2025-03-24 12:51:23,849 - grpc_ips - INFO - Replica Set Mongo is in use
+2025-03-24 12:51:24,712 - grpc_ips - INFO - Successfully connected to MongoDB!

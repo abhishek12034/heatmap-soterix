@@ -1,0 +1,20 @@
+2025-01-27 10:57:14,398 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-01-27 10:57:14,859 - grpc_ips - INFO - Successfully connected to MongoDB!
+2025-01-27 11:02:27,542 - grpc_ips - INFO - Server is shutting down...
+2025-01-27 17:48:53,919 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-01-27 17:48:54,376 - grpc_ips - INFO - Successfully connected to MongoDB!
+2025-01-27 17:52:36,215 - grpc_ips - INFO - Server is shutting down...
+2025-01-27 12:41:55,569 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-01-27 12:41:56,113 - grpc_ips - INFO - Successfully connected to MongoDB!
+2025-01-27 12:43:44,299 - grpc_ips - INFO - Server is shutting down...
+2025-01-28 07:09:47,498 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-01-28 07:09:48,526 - grpc_ips - INFO - Successfully connected to MongoDB!
+2025-01-28 07:39:34,704 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-01-28 07:39:35,160 - grpc_ips - INFO - Successfully connected to MongoDB!
+2025-01-28 07:41:26,866 - grpc_ips - INFO - Server is shutting down...
+2025-01-28 07:46:24,486 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-01-28 07:46:24,963 - grpc_ips - INFO - Successfully connected to MongoDB!
+2025-01-28 07:50:31,533 - grpc_ips - INFO - Server is shutting down...
+2025-01-28 08:01:58,860 - grpc_ips - INFO - IS_IMAGE_MATRIX_REQUIRED false and IS_IMAGE_BYTES_REQUIRED is true
+2025-01-28 08:01:59,256 - grpc_ips - INFO - Successfully connected to MongoDB!
+2025-01-28 08:03:53,236 - grpc_ips - INFO - Server is shutting down...

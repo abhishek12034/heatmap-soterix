@@ -1,0 +1,5 @@
+*.c
+*.cpython*
+*.o
+build
+docker-build
